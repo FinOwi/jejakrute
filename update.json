@@ -1,8 +1,8 @@
 {
-  "versionCode": 2155,
-  "versionName": "0.42.17",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.17/JEJAKRUTE-v0.42.17-universal.apk",
-  "notes": "JEJAKRUTE v0.42.17 — penyempurnaan tampilan:\n• Dialog pembaruan dirapikan: catatan rilis kini bisa digulir dan tampil sebagai daftar poin yang rapi — tombol tidak lagi tertimpa teks catatan yang panjang.\n• Perbaikan kecil lainnya di balik layar.",
+  "versionCode": 2158,
+  "versionName": "0.42.20",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.20/JEJAKRUTE-v0.42.20-universal.apk",
+  "notes": "JEJAKRUTE v0.42.20 — kompas, deteksi gunung & kartu bagikan:\n• Kompas jauh lebih akurat dan jujur: azimut dihitung kontinu tanpa lompatan saat HP dipegang tegak, ada peringatan kalibrasi bila terdeteksi gangguan magnet di sekitar, dan dial menampilkan tanda tunggu sampai sensor benar-benar terkunci.\n• Mode Ikuti Hadap di peta navigasi kini memakai Utara Sejati.\n• Deteksi gunung otomatis: saat merekam pendakian, aplikasi mengenali gunung katalog terdekat dari GPS-mu dan menampilkan garis panduan rutenya di peta.\n• Kartu Bagikan Replay kini menampilkan MDPL (titik tertinggi trek) dan statistik sesuai aktivitas — rekaman berkendara menampilkan kecepatan rata-rata & maksimum; tersedia pilihan tema kartu baru.\n• Simpan Gambar dari kartu bagikan kini masuk Galeri HP (Pictures/JEJAKRUTE).\n• Impor GPX tanpa memilih lokasi kini mendeteksi gunung dari trek secara otomatis.",
   "wajib": false,
-  "sha256": "de7f9158a5f253f25ef8a7e62bf6fe5eb4de0adca9d270ef6a176e09665ac6aa"
+  "sha256": "59b8b4ef6360642acc86aad8d6b10a478957aa904aae391fcb6623db7f3ae1ba"
 }
