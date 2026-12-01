@@ -1,8 +1,8 @@
 {
-  "versionCode": 2159,
-  "versionName": "0.42.21",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.21/JEJAKRUTE-v0.42.21-universal.apk",
-  "notes": "JEJAKRUTE v0.42.21 — rilis pemeliharaan:\n• Tidak ada perubahan tampilan maupun fitur: rilis ini mengonsolidasikan hasil sertifikasi E2E pra-rilis publik (10 alur pengujian emulator lulus penuh) ke basis kode resmi.\n• Perbaikan portabilitas build di balik layar agar proses rilis berikutnya lebih andal.",
+  "versionCode": 2160,
+  "versionName": "0.42.22",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.22/JEJAKRUTE-v0.42.22-universal.apk",
+  "notes": "JEJAKRUTE v0.42.22:\n• Penyelarasan arah kerucut kompas pada peta navigasi mengikuti hasil audit versi PC: penanda arah hadap kini memakai azimut utara sejati secara langsung.\n• Rilis satu perubahan terfokus — tidak ada perubahan fitur atau tampilan lain.",
   "wajib": false,
-  "sha256": "b126fb6a845d3950433a2c5a45bfcb0d3e84eabefebadbbaf04c986a1527bbc0"
+  "sha256": "3ec3fb1f24ad0fc34e9231f1254cfd7cfac3d83afce01a3cabd3ff66571022db"
 }
