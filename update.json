@@ -1,8 +1,8 @@
 {
-  "versionCode": 2160,
-  "versionName": "0.42.22",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.22/JEJAKRUTE-v0.42.22-universal.apk",
-  "notes": "JEJAKRUTE v0.42.22:\n• Penyelarasan arah kerucut kompas pada peta navigasi mengikuti hasil audit versi PC: penanda arah hadap kini memakai azimut utara sejati secara langsung.\n• Rilis satu perubahan terfokus — tidak ada perubahan fitur atau tampilan lain.",
+  "versionCode": 2162,
+  "versionName": "0.42.24",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.24/JEJAKRUTE-v0.42.24-universal.apk",
+  "notes": "JEJAKRUTE v0.42.24:\n• Peta 3D Real baru: citra satelit asli + relief DEM untuk SEMUA lokasi berkordinat di katalog (tidak lagi hanya 5 gunung pilot) — cukup buka dengan data internet sekali, sesudahnya tersimpan otomatis dan bisa dibuka offline.\n• Feed komunitas tampil lebih bersih: header menyusut saat scroll, komposer tunggal, filter cepat (Semua, Foto & 3D, Kicau, Bareng), dan section Bareng langsung menampilkan daftar room mendaki yang terbuka.\n• Badge terpasang di profil naik jadi 4, dengan halaman Semua Lencana untuk melihat seluruh badge pengguna lain (filter Gunung, Gelar, Khusus).\n• Pembersihan teks antarmuka mode terang & mode offline mesh.",
   "wajib": false,
-  "sha256": "3ec3fb1f24ad0fc34e9231f1254cfd7cfac3d83afce01a3cabd3ff66571022db"
+  "sha256": "5a21a24136aa78def071b2cdfc61cbb36ca494b8b9515865577cee3383a065f7"
 }
