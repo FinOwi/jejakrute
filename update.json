@@ -1,8 +1,8 @@
 {
-  "versionCode": 2162,
-  "versionName": "0.42.24",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.24/JEJAKRUTE-v0.42.24-universal.apk",
-  "notes": "JEJAKRUTE v0.42.24:\n• Peta 3D Real baru: citra satelit asli + relief DEM untuk SEMUA lokasi berkordinat di katalog (tidak lagi hanya 5 gunung pilot) — cukup buka dengan data internet sekali, sesudahnya tersimpan otomatis dan bisa dibuka offline.\n• Feed komunitas tampil lebih bersih: header menyusut saat scroll, komposer tunggal, filter cepat (Semua, Foto & 3D, Kicau, Bareng), dan section Bareng langsung menampilkan daftar room mendaki yang terbuka.\n• Badge terpasang di profil naik jadi 4, dengan halaman Semua Lencana untuk melihat seluruh badge pengguna lain (filter Gunung, Gelar, Khusus).\n• Pembersihan teks antarmuka mode terang & mode offline mesh.",
+  "versionCode": 2165,
+  "versionName": "0.42.27",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.27/JEJAKRUTE-v0.42.27-universal.apk",
+  "notes": "JEJAKRUTE v0.42.27:\n• Status keamanan lokasi kini tampil di halaman Detail Lokasi dan selalu mengikuti data server JEJAKRUTE — perubahan status gunung (dibuka/ditutup) dan peringatan bencana/keamanan berikutnya tampil otomatis, tanpa perlu update aplikasi lagi.\n• Kartu status lama Gunung Sibayak yang sudah tidak berlaku telah dihapus. Status yang benar: pendakian Sibayak DIBUKA KEMBALI sejak 23 November 2026.\n• Peta 3D Real Gunung Sibayak kini menampilkan gunung dan penanda posnya saja — garis rute lama yang belum tervalidasi ditahan sampai trek GPS resminya tersedia (berlaku juga di Pratinjau 3D web).",
   "wajib": false,
-  "sha256": "5a21a24136aa78def071b2cdfc61cbb36ca494b8b9515865577cee3383a065f7"
+  "sha256": "ede0915d1a4bc8783fb00bd2785c387286e717ea307d6e19591e971130e04a27"
 }
