@@ -1,8 +1,8 @@
 {
-  "versionCode": 2167,
-  "versionName": "0.42.28",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.28/JEJAKRUTE-v0.42.28-universal.apk",
-  "notes": "JEJAKRUTE v0.42.28:\n• Grup Mendaki Bareng yang sudah kamu ikuti kini TERSIMPAN di HP — tetap tampil dan bisa dibuka (masuk Room) walau tanpa internet sama sekali, lengkap dengan pesan room terakhir. Buka aplikasi sekali saat online agar grupmu tersinkron.\n• Chat Offline (Mode Rombongan) jauh lebih mudah menyambung: sambung ulang otomatis, tombol Pindai Ulang & sambung manual ke rekan, panduan menyalakan Bluetooth/Lokasi/Wi-Fi langsung dari aplikasi.\n• Rekam GPS lebih cepat mengunci satelit di gunung: penerima tidak lagi diputus saat menunggu kunci pertama, ada tombol Kunci Ulang GPS, dan penanganan selisih jam satelit vs HP diperbaiki.",
+  "versionCode": 2168,
+  "versionName": "0.42.29",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.29/JEJAKRUTE-v0.42.29-universal.apk",
+  "notes": "JEJAKRUTE v0.42.29:\n• NAVIGASI PENUH OFFLINE: deteksi belokan jalur otomatis, TrackBack (kembali ke awal), balik arah rute naik/turun, navigasi ke pin target & waypoint lapangan (air, camp, bahaya), profil elevasi langsung dengan posisi kamu, pencarian tujuan & input koordinat — semua tanpa internet.\n• Panduan Upload GPX baru: kartu edukasi 3 langkah + panduan lengkap agar rute kontribusimu cepat lolos moderasi.\n• Perbaikan menyeluruh: banner status lokasi kini selalu segar saat berpindah lokasi, dialog update lebih stabil, dan puluhan perbaikan kecil di peta, rekam, dan kontribusi.",
   "wajib": false,
-  "sha256": "ce033d07fa7431cdca752533f6afd7c9daab7cd70dcb6ba2363c311f35561804"
+  "sha256": "d72c90638ac66b84b896ec21642cda37d64c9ee98b4721a9fcd4053887afecf4"
 }
