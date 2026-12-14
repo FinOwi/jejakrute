@@ -1,8 +1,8 @@
 {
-  "versionCode": 2169,
-  "versionName": "0.42.30",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.30/JEJAKRUTE-v0.42.30-universal.apk",
-  "notes": "Peta 3D Real jauh lebih luas: jangkauan Luas ±20×20 km jadi bawaan, Panorama ±32×32 km, zoom tombol +/−/reset, ketuk dua kali, dan mode Layar Penuh instan. Plus audit keamanan & stabilitas menyeluruh: celah hapus berkas lewat chat offline ditutup, blur privasi 200 m diperketat, verifikasi tanda tangan APK pembaruan fail-closed, dan puluhan perbaikan GPS, memori, kontras tema, serta anti-overflow.",
+  "versionCode": 2171,
+  "versionName": "0.42.32",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.32/JEJAKRUTE-v0.42.32-universal.apk",
+  "notes": "Sekarang ada dua cara mendapatkan Badge Gunung: rute komunitas terverifikasi, atau rekaman GPS akurat yang benar-benar sampai puncak — badge terbuka otomatis. Verifikasinya ketat: radius puncak, minimal dua titik GPS di zona puncak, aktivitas jalan kaki, bukan GPS palsu, dan elevasi sesuai ketinggian gunung. Kunjungan akurat ke lokasi wisata juga tercatat untuk progres Badge Traveler.",
   "wajib": false,
-  "sha256": "9d1433d38500115c4084149f935f1bee065d6f2dd8b4af26ee33eb751d4000dc"
+  "sha256": "4e1a4829a559052d218fa517742b8515f45362ad187d056912580f2e2341f9f2"
 }
