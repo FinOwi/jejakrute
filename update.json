@@ -1,8 +1,8 @@
 {
-  "versionCode": 2171,
-  "versionName": "0.42.32",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.32/JEJAKRUTE-v0.42.32-universal.apk",
-  "notes": "Sekarang ada dua cara mendapatkan Badge Gunung: rute komunitas terverifikasi, atau rekaman GPS akurat yang benar-benar sampai puncak — badge terbuka otomatis. Verifikasinya ketat: radius puncak, minimal dua titik GPS di zona puncak, aktivitas jalan kaki, bukan GPS palsu, dan elevasi sesuai ketinggian gunung. Kunjungan akurat ke lokasi wisata juga tercatat untuk progres Badge Traveler.",
+  "versionCode": 2172,
+  "versionName": "0.42.33",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.33/JEJAKRUTE-v0.42.33-universal.apk",
+  "notes": "Pembaruan kesiapan dan keamanan: perekaman GPS kini berjalan penuh lewat layanan foreground tanpa izin lokasi latar belakang, manifest diperkeras, aset tak terpakai dibersihkan, dan build dirilis terobfuscate. Badge puncak otomatis dari rekaman GPS akurat tetap berjalan seperti versi sebelumnya.",
   "wajib": false,
-  "sha256": "4e1a4829a559052d218fa517742b8515f45362ad187d056912580f2e2341f9f2"
+  "sha256": "6d30446c919d1cb96dfb1ea00d95a27fb6fb6c45428cd6f02111744778a0b12e"
 }
