@@ -1,8 +1,8 @@
 {
-  "versionCode": 2172,
-  "versionName": "0.42.33",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.33/JEJAKRUTE-v0.42.33-universal.apk",
-  "notes": "Pembaruan kesiapan dan keamanan: perekaman GPS kini berjalan penuh lewat layanan foreground tanpa izin lokasi latar belakang, manifest diperkeras, aset tak terpakai dibersihkan, dan build dirilis terobfuscate. Badge puncak otomatis dari rekaman GPS akurat tetap berjalan seperti versi sebelumnya.",
+  "versionCode": 2173,
+  "versionName": "0.42.34",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.34/JEJAKRUTE-v0.42.34-universal.apk",
+  "notes": "Perbaikan tampilan: seluruh antarmuka kini berhenti di atas bar navigasi HP (edge-to-edge Android 15+) — kontrol terbawah peta navigasi, replay, dan halaman lain tidak lagi bertabrakan dengan tombol navigasi sistem.",
   "wajib": false,
-  "sha256": "6d30446c919d1cb96dfb1ea00d95a27fb6fb6c45428cd6f02111744778a0b12e"
+  "sha256": "be10eadeb773895612e8b7a9838bd9bafbcd01345d21aaa46d8068e98d230592"
 }
