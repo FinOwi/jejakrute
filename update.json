@@ -1,8 +1,8 @@
 {
-  "versionCode": 2177,
-  "versionName": "0.42.38",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.38/JEJAKRUTE-v0.42.38-universal.apk",
-  "notes": "JEJAKRUTE v0.42.38 (2177)\n\n- Peta offline beneran offline: lapis \"Offline (Peta Kita)\" kini memakai paket peta vektor JEJAKRUTE sendiri (kontur 25 m, sungai, jalan, jalur setapak & label) yang diunduh sekali lalu tampil penuh tanpa sinyal sama sekali.\n- 21 paket peta offline tersedia di Pengaturan → Peta Offline: Sibuatan, Sibayak, Pusuk Buhit, Sorik Marapi, Bukit Gundul + 16 gunung Jawa (Semeru, Bromo, Kawah Ijen, Arjuno, Slamet, Sumbing, Sindoro, Merbabu, Merapi, Prau, Lawu, Ciremai, Gede, Pangrango, Papandayan, Tangkuban Perahu).\n- Detail lokasi 16 gunung Jawa kini membuka peta topografi paket offline-nya.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
+  "versionCode": 2178,
+  "versionName": "0.42.39",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.39/JEJAKRUTE-v0.42.39-universal.apk",
+  "notes": "JEJAKRUTE v0.42.39 (2178)\n\n- Peta tidak pecah lagi saat diperbesar: zoom kamera kini dibatasi sesuai ketajaman lapis aktif (Offline/CyclOSM/Esri sampai 18, Jalan 17, Topo Online 15). Ganti lapis ke batas lebih rendah otomatis menarik kamera mundur — tidak ada lagi tile direntangkan.\n- Mode Layar Penuh peta navigasi & topografi: tombol layar penuh di kanan peta menyembunyikan bilah atas, panel bawah & bilah sistem, tapi semua fitur navigasi tetap tersedia sebagai overlay (kompas, tombol GPS, pemilih lapis, kontur, Balik Arah, TrackBack, Waypoint, Tujuan, info GPS/elevasi/sisa jarak/ETA). Tombol Kembali keluar dari layar penuh dulu.\n- Laporkan Postingan & Blokir Pengguna: ketuk menu pada postingan/profil untuk melaporkan konten atau memblokir pengguna.\n- Perbaikan kecil tampilan medan (hillshade DEM lebih halus saat diperbesar).\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
   "wajib": false,
-  "sha256": "1fd82bd4605a9e475ceaddeeeb482694dbfeac216009560eb78fd0577e737899"
+  "sha256": "a282afaef43722e873f3b955d82bbecbf314e2e6a8f484ed43ba5954553feab6"
 }
