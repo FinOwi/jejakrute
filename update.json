@@ -1,8 +1,8 @@
 {
-  "versionCode": 2173,
-  "versionName": "0.42.34",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.34/JEJAKRUTE-v0.42.34-universal.apk",
-  "notes": "Perbaikan tampilan: seluruh antarmuka kini berhenti di atas bar navigasi HP (edge-to-edge Android 15+) — kontrol terbawah peta navigasi, replay, dan halaman lain tidak lagi bertabrakan dengan tombol navigasi sistem.",
+  "versionCode": 2175,
+  "versionName": "0.42.36",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.36/JEJAKRUTE-v0.42.36-universal.apk",
+  "notes": "JEJAKRUTE v0.42.36 (2175)\n\n- Peta navigasi HD: relief dan garis kontur tajam saat zoom dekat, gaya kontur terang berlabel ketinggian seperti Pratinjau 3D web; tile not available raksasa di zoom tinggi dihilangkan.\n- GNSS Dual-Stream dan Mode Kanopi untuk akurasi di bawah tutupan pohon.\n- Hemat baterai saat layar terkunci.\n- Auto-Save Draf rekaman: trek tidak hilang bila aplikasi tertutup.\n- Perbaikan navigasi pendakian/berkendara dan kompas.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
   "wajib": false,
-  "sha256": "be10eadeb773895612e8b7a9838bd9bafbcd01345d21aaa46d8068e98d230592"
+  "sha256": "9ea0fa4da2e8b1c711b2335fb7983a1c23181932af2877bc8683fb7b52ce1aa4"
 }
