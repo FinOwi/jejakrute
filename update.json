@@ -1,8 +1,8 @@
 {
-  "versionCode": 2175,
-  "versionName": "0.42.36",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.36/JEJAKRUTE-v0.42.36-universal.apk",
-  "notes": "JEJAKRUTE v0.42.36 (2175)\n\n- Peta navigasi HD: relief dan garis kontur tajam saat zoom dekat, gaya kontur terang berlabel ketinggian seperti Pratinjau 3D web; tile not available raksasa di zoom tinggi dihilangkan.\n- GNSS Dual-Stream dan Mode Kanopi untuk akurasi di bawah tutupan pohon.\n- Hemat baterai saat layar terkunci.\n- Auto-Save Draf rekaman: trek tidak hilang bila aplikasi tertutup.\n- Perbaikan navigasi pendakian/berkendara dan kompas.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
+  "versionCode": 2176,
+  "versionName": "0.42.37",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.37/JEJAKRUTE-v0.42.37-universal.apk",
+  "notes": "JEJAKRUTE v0.42.37 (2176)\n\n- Kontur vektor tajam di semua zoom: garis kontur 3 tingkat (25/50/250 m) berlabel ketinggian, tidak lagi pecah saat zoom dekat.\n- Lapis baru Topo HD (Jalur Gunung) resolusi retina untuk detail jalur setapak.\n- Cache tile offline: peta yang sudah pernah dilihat tersimpan di perangkat (maks 200 MB) dan tampil lagi tanpa sinyal.\n- Perbaikan GPX multi-segmen: rute tidak lagi menggambar garis lurus memotong gunung.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
   "wajib": false,
-  "sha256": "9ea0fa4da2e8b1c711b2335fb7983a1c23181932af2877bc8683fb7b52ce1aa4"
+  "sha256": "665b1aa24b07a9324ea10fe0bd680e7b1d77284f131a6d1563ecdb341e368706"
 }
