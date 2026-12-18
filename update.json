@@ -1,8 +1,8 @@
 {
-  "versionCode": 2176,
-  "versionName": "0.42.37",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.37/JEJAKRUTE-v0.42.37-universal.apk",
-  "notes": "JEJAKRUTE v0.42.37 (2176)\n\n- Kontur vektor tajam di semua zoom: garis kontur 3 tingkat (25/50/250 m) berlabel ketinggian, tidak lagi pecah saat zoom dekat.\n- Lapis baru Topo HD (Jalur Gunung) resolusi retina untuk detail jalur setapak.\n- Cache tile offline: peta yang sudah pernah dilihat tersimpan di perangkat (maks 200 MB) dan tampil lagi tanpa sinyal.\n- Perbaikan GPX multi-segmen: rute tidak lagi menggambar garis lurus memotong gunung.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
+  "versionCode": 2177,
+  "versionName": "0.42.38",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.38/JEJAKRUTE-v0.42.38-universal.apk",
+  "notes": "JEJAKRUTE v0.42.38 (2177)\n\n- Peta offline beneran offline: lapis \"Offline (Peta Kita)\" kini memakai paket peta vektor JEJAKRUTE sendiri (kontur 25 m, sungai, jalan, jalur setapak & label) yang diunduh sekali lalu tampil penuh tanpa sinyal sama sekali.\n- 21 paket peta offline tersedia di Pengaturan → Peta Offline: Sibuatan, Sibayak, Pusuk Buhit, Sorik Marapi, Bukit Gundul + 16 gunung Jawa (Semeru, Bromo, Kawah Ijen, Arjuno, Slamet, Sumbing, Sindoro, Merbabu, Merapi, Prau, Lawu, Ciremai, Gede, Pangrango, Papandayan, Tangkuban Perahu).\n- Detail lokasi 16 gunung Jawa kini membuka peta topografi paket offline-nya.\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
   "wajib": false,
-  "sha256": "665b1aa24b07a9324ea10fe0bd680e7b1d77284f131a6d1563ecdb341e368706"
+  "sha256": "1fd82bd4605a9e475ceaddeeeb482694dbfeac216009560eb78fd0577e737899"
 }
