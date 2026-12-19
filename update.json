@@ -1,8 +1,8 @@
 {
-  "versionCode": 2178,
-  "versionName": "0.42.39",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.39/JEJAKRUTE-v0.42.39-universal.apk",
-  "notes": "JEJAKRUTE v0.42.39 (2178)\n\n- Peta tidak pecah lagi saat diperbesar: zoom kamera kini dibatasi sesuai ketajaman lapis aktif (Offline/CyclOSM/Esri sampai 18, Jalan 17, Topo Online 15). Ganti lapis ke batas lebih rendah otomatis menarik kamera mundur — tidak ada lagi tile direntangkan.\n- Mode Layar Penuh peta navigasi & topografi: tombol layar penuh di kanan peta menyembunyikan bilah atas, panel bawah & bilah sistem, tapi semua fitur navigasi tetap tersedia sebagai overlay (kompas, tombol GPS, pemilih lapis, kontur, Balik Arah, TrackBack, Waypoint, Tujuan, info GPS/elevasi/sisa jarak/ETA). Tombol Kembali keluar dari layar penuh dulu.\n- Laporkan Postingan & Blokir Pengguna: ketuk menu pada postingan/profil untuk melaporkan konten atau memblokir pengguna.\n- Perbaikan kecil tampilan medan (hillshade DEM lebih halus saat diperbesar).\n\nAPK universal Android 7.0+ (ARM + ARM64). Gratis, tanpa iklan.",
+  "versionCode": 2179,
+  "versionName": "0.42.40",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.40/JEJAKRUTE-v0.42.40-universal.apk",
+  "notes": "JEJAKRUTE v0.42.40 (2179)\n\n- Katalog dan paket peta offline kini dibaca dari server: 102 lokasi dan 102 paket offline langsung tampil di aplikasi, dan lokasi/paket baru berikutnya muncul tanpa update aplikasi. Daftar tertanam tetap jadi cadangan saat offline total.\n- Rute kurasi JEJAKRUTE tampil tanpa nama pengguna di semua permukaan aplikasi.\n- Tautan berkas .gpx dari jejakrute.com membuka aplikasi langsung.",
   "wajib": false,
-  "sha256": "a282afaef43722e873f3b955d82bbecbf314e2e6a8f484ed43ba5954553feab6"
+  "sha256": "0b633dbd2ab05ec9348d5e3f6ac957e8164d6a6c73afc3c695d4ec6ba1b6caa8"
 }
