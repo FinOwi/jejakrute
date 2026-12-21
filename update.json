@@ -1,8 +1,8 @@
 {
-  "versionCode": 2179,
-  "versionName": "0.42.40",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.40/JEJAKRUTE-v0.42.40-universal.apk",
-  "notes": "JEJAKRUTE v0.42.40 (2179)\n\n- Katalog dan paket peta offline kini dibaca dari server: 102 lokasi dan 102 paket offline langsung tampil di aplikasi, dan lokasi/paket baru berikutnya muncul tanpa update aplikasi. Daftar tertanam tetap jadi cadangan saat offline total.\n- Rute kurasi JEJAKRUTE tampil tanpa nama pengguna di semua permukaan aplikasi.\n- Tautan berkas .gpx dari jejakrute.com membuka aplikasi langsung.",
+  "versionCode": 2183,
+  "versionName": "0.42.44",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.44/JEJAKRUTE-v0.42.44-universal.apk",
+  "notes": "JEJAKRUTE v0.42.44 (2183)\n\n- Tampilan detail katalog baru: hero peta Pratinjau 3D Real dan Topografi HD 2D dengan kontrol jangkauan Standar/Luas/Panorama, tab Rute, Cuaca, Detail, dan Lainnya, serta dock Rekam dan Ikuti/Peta Jalur.\n- Moderasi komunitas lengkap: laporkan postingan dan rute masuk ke server, blokir dan buka blokir tersinkron per akun di semua permukaan (feed, Klip, rute, komentar, profil, Mendaki Bareng), dan halaman moderator untuk menindak laporan.\n- Rute kurasi JEJAKRUTE tampil tanpa nama pengguna; katalog 102 lokasi dan paket peta offline dibaca dari server dengan daftar tertanam sebagai cadangan offline.\n- Banner status lokasi jujur saat data belum termuat, cache tile persisten yang sembuh sendiri, dan koreksi koordinat Puncak Deleng Pintau Sibayak 2.212 mdpl.",
   "wajib": false,
-  "sha256": "0b633dbd2ab05ec9348d5e3f6ac957e8164d6a6c73afc3c695d4ec6ba1b6caa8"
+  "sha256": "18bdd1f25587ba6d3ed50fd33c8e5f467ae279ff405b6779dc38cf432aa5d12b"
 }
