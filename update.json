@@ -1,8 +1,8 @@
 {
-  "versionCode": 2183,
-  "versionName": "0.42.44",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.44/JEJAKRUTE-v0.42.44-universal.apk",
-  "notes": "JEJAKRUTE v0.42.44 (2183)\n\n- Tampilan detail katalog baru: hero peta Pratinjau 3D Real dan Topografi HD 2D dengan kontrol jangkauan Standar/Luas/Panorama, tab Rute, Cuaca, Detail, dan Lainnya, serta dock Rekam dan Ikuti/Peta Jalur.\n- Moderasi komunitas lengkap: laporkan postingan dan rute masuk ke server, blokir dan buka blokir tersinkron per akun di semua permukaan (feed, Klip, rute, komentar, profil, Mendaki Bareng), dan halaman moderator untuk menindak laporan.\n- Rute kurasi JEJAKRUTE tampil tanpa nama pengguna; katalog 102 lokasi dan paket peta offline dibaca dari server dengan daftar tertanam sebagai cadangan offline.\n- Banner status lokasi jujur saat data belum termuat, cache tile persisten yang sembuh sendiri, dan koreksi koordinat Puncak Deleng Pintau Sibayak 2.212 mdpl.",
+  "versionCode": 2184,
+  "versionName": "0.42.45",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.45/JEJAKRUTE-v0.42.45-universal.apk",
+  "notes": "JEJAKRUTE v0.42.45 (2184)\n\n- Perbaikan keselamatan P0: konfirmasi turun jujur, posisi tidak ditimpa rekaman lama, jam HP masa depan dijepit, kontak darurat tersinkron atomik lewat server, SOS tidak hilang dari antrean, dan blur ujung trek publik fail-closed.\n- Tautan GPX jejakrute.com kini terbuka otomatis di aplikasi.\n- Tampilan detail katalog baru dan moderasi komunitas lengkap dari versi sebelumnya tetap dipertahankan.",
   "wajib": false,
-  "sha256": "18bdd1f25587ba6d3ed50fd33c8e5f467ae279ff405b6779dc38cf432aa5d12b"
+  "sha256": "dbb55f0150b5318745be462fb1ac35ad3adcf8906020fcadf6b829e649530c70"
 }
