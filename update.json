@@ -1,8 +1,8 @@
 {
-  "versionCode": 2184,
-  "versionName": "0.42.45",
-  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.45/JEJAKRUTE-v0.42.45-universal.apk",
-  "notes": "JEJAKRUTE v0.42.45 (2184)\n\n- Perbaikan keselamatan P0: konfirmasi turun jujur, posisi tidak ditimpa rekaman lama, jam HP masa depan dijepit, kontak darurat tersinkron atomik lewat server, SOS tidak hilang dari antrean, dan blur ujung trek publik fail-closed.\n- Tautan GPX jejakrute.com kini terbuka otomatis di aplikasi.\n- Tampilan detail katalog baru dan moderasi komunitas lengkap dari versi sebelumnya tetap dipertahankan.",
+  "versionCode": 2185,
+  "versionName": "0.42.46",
+  "apkUrl": "https://github.com/FinOwi/jejakrute/releases/download/v0.42.46/JEJAKRUTE-v0.42.46-universal.apk",
+  "notes": "JEJAKRUTE v0.42.46 (2185)\n\n- Menu titik tiga postingan diperbaiki (Jadikan Publik/Privat, Hapus, Laporkan, Blokir).\n- Gerbang login awal dengan pilihan tamu yang persisten.\n- Hapus grup Mendaki Bareng kini tersinkron ke server dan terverifikasi.\n- Hapus akun lebih tuntas; pos Sibayak tidak lagi bocor di perencana dan impor GPX.\n- Peta 3D katalog dengan pemilih rute; perbaikan keamanan tautan GPX dan unduh media.",
   "wajib": false,
-  "sha256": "dbb55f0150b5318745be462fb1ac35ad3adcf8906020fcadf6b829e649530c70"
+  "sha256": "8ab6948abdc324aafc7abc20843a41829676f8fb0e890685f5e62c03612e9967"
 }
